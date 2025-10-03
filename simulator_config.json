@@ -1,0 +1,15 @@
+{
+  "last_position": {
+    "x": 22.926153846153856,
+    "y": 135.68615384615381,
+    "distance": -6.099999999999996
+  },
+  "texture": "Default",
+  "auto_rotate": false,
+  "mouse_sensitivity": 0.2,
+  "view_mode": "Normal",
+  "animation_enabled": false,
+  "effects_enabled": true,
+  "sound_enabled": true,
+  "atmosphere_enabled": false
+}
